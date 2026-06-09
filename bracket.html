@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Live Bracket | TWBC</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<nav class="topbar">
+  <a class="brand" href="index.html">TWBC</a>
+  <div>
+    <a href="newswire.html">Newswire</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="bracket.html">Bracket</a>
+    <a href="teams.html">Teams</a>
+    <a href="players.html">Rankings</a>
+    <a href="odds.html">Odds</a>
+    <a href="records.html">Records</a>
+    <a href="awards.html">Awards Vault</a>
+    <a href="history.html">History</a>
+  </div>
+</nav>
+<main class="container page">
+  <h1>Live Bracket</h1>
+  <p class="muted">Click a team to advance it. Use the manual fill boxes for losers bracket games as results come in.</p>
+  <button class="btn small" onclick="resetBracket()">Reset Bracket</button>
+
+  <section class="table-card">
+    <h2>Winners Bracket</h2>
+    <div class="bracket bracket-wide">
+      <div class="round">
+        <h2>Round One</h2>
+        <div class="match">
+          <span class="game-label">GM1 · 12:00</span>
+          <button onclick="advance(this,'gm7a'); setLoser(this,'gm5a')">Wife Beaters National</button>
+          <button onclick="advance(this,'gm7a'); setLoser(this,'gm5a')">Dirtbags Elite</button>
+        </div>
+        <div class="match">
+          <span class="game-label">GM2 · 12:30</span>
+          <button onclick="advance(this,'gm7b'); setLoser(this,'gm5b')">Pistol Shrimp</button>
+          <button onclick="advance(this,'gm7b'); setLoser(this,'gm5b')">Wood Chuckers</button>
+        </div>
+        <div class="match">
+          <span class="game-label">GM3 · 1:00</span>
+          <button onclick="advance(this,'gm8a'); setLoser(this,'gm6a')">PNW Allstars</button>
+          <button onclick="advance(this,'gm8a'); setLoser(this,'gm6a')">Lil Nuggets</button>
+        </div>
+        <div class="match">
+          <span class="game-label">GM4 · 1:30</span>
+          <button onclick="advance(this,'gm8b'); setLoser(this,'gm6b')">Bush Campers</button>
+          <button onclick="advance(this,'gm8b'); setLoser(this,'gm6b')">Wahoos Scout Team</button>
+        </div>
+      </div>
+
+      <div class="round">
+        <h2>Winners Quarterfinals</h2>
+        <div class="match">
+          <span class="game-label">GM7 · 3:00</span>
+          <button id="gm7a" onclick="advance(this,'gm11a'); setLoser(this,'gm9b')">Winner GM1</button>
+          <button id="gm7b" onclick="advance(this,'gm11a'); setLoser(this,'gm9b')">Winner GM2</button>
+        </div>
+        <div class="match">
+          <span class="game-label">GM8 · 3:30</span>
+          <button id="gm8a" onclick="advance(this,'gm11b'); setLoser(this,'gm10b')">Winner GM3</button>
+          <button id="gm8b" onclick="advance(this,'gm11b'); setLoser(this,'gm10b')">Winner GM4</button>
+        </div>
+      </div>
+
+      <div class="round">
+        <h2>Winners Semi</h2>
+        <div class="match">
+          <span class="game-label">GM11 · 5:00</span>
+          <button id="gm11a" onclick="advance(this,'champA'); setLoser(this,'gm13b')">Winner GM7</button>
+          <button id="gm11b" onclick="advance(this,'champA'); setLoser(this,'gm13b')">Winner GM8</button>
+        </div>
+      </div>
+
+      <div class="round champion-round">
+        <h2>Championship</h2>
+        <div class="match final">
+          <span class="game-label">GM14 · 6:30</span>
+          <button id="champA" onclick="advance(this,'champion')">Winner GM11</button>
+          <button id="champB" onclick="advance(this,'champion')">Winner GM13</button>
+        </div>
+        <div class="match final">
+          <span class="game-label">GM15 · 7:00 · If Needed</span>
+          <button id="ifNeededA" onclick="advance(this,'champion')">TBD</button>
+          <button id="ifNeededB" onclick="advance(this,'champion')">TBD</button>
+        </div>
+        <div class="champion-box">Champion: <strong id="champion">TBD</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="table-card">
+    <h2>Losers Bracket</h2>
+    <p class="muted">Losers from Round One and Winners Bracket games will auto-fill when possible. You can also click any placeholder and type a team name.</p>
+
+    <div class="bracket losers-bracket">
+      <div class="round">
+        <h2>Losers Round 2</h2>
+        <div class="match">
+          <span class="game-label">GM5 · 2:00</span>
+          <button id="gm5a" onclick="advance(this,'gm9a')">Loser GM1</button>
+          <button id="gm5b" onclick="advance(this,'gm9a')">Loser GM2</button>
+        </div>
+        <div class="match">
+          <span class="game-label">GM6 · 2:30</span>
+          <button id="gm6a" onclick="advance(this,'gm10a')">Loser GM3</button>
+          <button id="gm6b" onclick="advance(this,'gm10a')">Loser GM4</button>
+        </div>
+      </div>
+
+      <div class="round">
+        <h2>Losers Quarterfinals</h2>
+        <div class="match">
+          <span class="game-label">GM9 · 4:00</span>
+          <button id="gm9a" onclick="advance(this,'gm12a')">Winner GM5</button>
+          <button id="gm9b" onclick="advance(this,'gm12a')">Loser GM7</button>
+        </div>
+        <div class="match">
+          <span class="game-label">GM10 · 4:30</span>
+          <button id="gm10a" onclick="advance(this,'gm12b')">Winner GM6</button>
+          <button id="gm10b" onclick="advance(this,'gm12b')">Loser GM8</button>
+        </div>
+      </div>
+
+      <div class="round">
+        <h2>Losers Quarterfinal</h2>
+        <div class="match">
+          <span class="game-label">GM12 · 5:30</span>
+          <button id="gm12a" onclick="advance(this,'gm13a')">Winner GM9</button>
+          <button id="gm12b" onclick="advance(this,'gm13a')">Winner GM10</button>
+        </div>
+      </div>
+
+      <div class="round">
+        <h2>Losers Semi</h2>
+        <div class="match">
+          <span class="game-label">GM13 · 6:00</span>
+          <button id="gm13a" onclick="advance(this,'champB')">Winner GM12</button>
+          <button id="gm13b" onclick="advance(this,'champB')">Loser GM11</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="table-card">
+    <h2>Manual Fill</h2>
+    <p class="muted">Use these quick buttons if you need to manually type a team into any bracket slot.</p>
+    <div class="manual-grid">
+      <button onclick="manualFill('gm5a')">Edit GM5 Team 1</button>
+      <button onclick="manualFill('gm5b')">Edit GM5 Team 2</button>
+      <button onclick="manualFill('gm6a')">Edit GM6 Team 1</button>
+      <button onclick="manualFill('gm6b')">Edit GM6 Team 2</button>
+      <button onclick="manualFill('gm9a')">Edit GM9 Team 1</button>
+      <button onclick="manualFill('gm9b')">Edit GM9 Team 2</button>
+      <button onclick="manualFill('gm10a')">Edit GM10 Team 1</button>
+      <button onclick="manualFill('gm10b')">Edit GM10 Team 2</button>
+      <button onclick="manualFill('gm12a')">Edit GM12 Team 1</button>
+      <button onclick="manualFill('gm12b')">Edit GM12 Team 2</button>
+      <button onclick="manualFill('gm13a')">Edit GM13 Team 1</button>
+      <button onclick="manualFill('gm13b')">Edit GM13 Team 2</button>
+      <button onclick="manualFill('champA')">Edit Champ Team 1</button>
+      <button onclick="manualFill('champB')">Edit Champ Team 2</button>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Trenerry Wiffleball Classic</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rankings | TWBC</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<nav class="topbar">
+  <a class="brand" href="index.html">TWBC</a>
+  <div>
+    <a href="newswire.html">Newswire</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="bracket.html">Bracket</a>
+    <a href="teams.html">Teams</a>
+    <a href="players.html">Rankings</a>
+    <a href="odds.html">Odds</a>
+    <a href="records.html">Records</a>
+    <a href="awards.html">Awards Vault</a>
+    <a href="history.html">History</a>
+  </div>
+</nav>
+<main class="container page">
+  <h1>TWBC Rankings</h1>
+  <p class="muted">Official TWBC player ranking archive. Only confirmed rankings are listed.</p>
+
+  <section class="rankings-hero">
+    <div>
+      <p class="eyebrow">Current Archive</p>
+      <h2>2025 Final Player Rankings</h2>
+      <p>The final top 10 from the 2025 TWBC season. The official final rankings archive currently covers 2022 through 2025.</p>
+    </div>
+    <div class="ranking-number">
+      <span>10</span>
+      <p>Ranked Players</p>
+    </div>
+  </section>
+
+  <section class="archive-tabs">
+    <button class="archive-btn active" onclick="showArchive('rankings-2025')">2025 Final</button>
+    <button class="archive-btn" onclick="showArchive('rankings-2024')">2024 Archive</button>
+    <button class="archive-btn" onclick="showArchive('rankings-2023')">2023 Archive</button>
+    <button class="archive-btn" onclick="showArchive('rankings-2022')">2022 Archive</button>
+  </section>
+
+  <section class="table-card archive-panel active" id="rankings-2025">
+    <h2>2025 Final TWBC Player Rankings</h2>
+    <table>
+      <tr>
+        <th>Rank</th>
+        <th>Pos</th>
+        <th>Player</th>
+        <th>Team</th>
+        <th>Notes</th>
+      </tr>
+      
+      <tr onclick="openPlayerCard('Joe Trenerry', 'SS', 'Wife Beaters National', '2× MVP, 1× Gold Glove, 4× champion, all-time home run leader.')">
+        <td>1</td>
+        <td>SS</td>
+        <td><strong>Joe Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>2× MVP, 1× Gold Glove, 4× champion, all-time home run leader.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Jack Trenerry', 'RHP', 'Wife Beaters National', '3× Cy Young, 1× MVP, 4× champion, all-time strikeout leader.')">
+        <td>2</td>
+        <td>RHP</td>
+        <td><strong>Jack Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>3× Cy Young, 1× MVP, 4× champion, all-time strikeout leader.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Phillip Northern', 'RHP', 'Bush Campers', '2025 Rookie of the Year and one of the top arms entering the next season.')">
+        <td>3</td>
+        <td>RHP</td>
+        <td><strong>Phillip Northern</strong></td>
+        <td>Bush Campers</td>
+        <td>2025 Rookie of the Year and one of the top arms entering the next season.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Aaron Huffman', 'OF', 'Bush Campers', '2025 Silver Slugger and one of the league’s top power bats.')">
+        <td>4</td>
+        <td>OF</td>
+        <td><strong>Aaron Huffman</strong></td>
+        <td>Bush Campers</td>
+        <td>2025 Silver Slugger and one of the league’s top power bats.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Alex Ablejabber', 'OF', 'Lil Nuggets', 'Top-five 2025 finisher and one of the cornerstones of the Lil Nuggets.')">
+        <td>5</td>
+        <td>OF</td>
+        <td><strong>Alex Ablejabber</strong></td>
+        <td>Lil Nuggets</td>
+        <td>Top-five 2025 finisher and one of the cornerstones of the Lil Nuggets.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Trey DeBroka', 'OF', 'Wife Beaters National', 'Leadoff threat and key piece of the defending champions.')">
+        <td>6</td>
+        <td>OF</td>
+        <td><strong>Trey DeBroka</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Leadoff threat and key piece of the defending champions.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Mick Keefer', 'TWP', 'PNW Allstars', 'Two-way impact player and one of PNW’s most important pieces.')">
+        <td>7</td>
+        <td>TWP</td>
+        <td><strong>Mick Keefer</strong></td>
+        <td>PNW Allstars</td>
+        <td>Two-way impact player and one of PNW’s most important pieces.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Cam Dombrowski', 'SS', 'Pistol Shrimp', '2025 Gold Glove winner with defense and offensive upside.')">
+        <td>8</td>
+        <td>SS</td>
+        <td><strong>Cam Dombrowski</strong></td>
+        <td>Pistol Shrimp</td>
+        <td>2025 Gold Glove winner with defense and offensive upside.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Tyler Bortone', 'OF', 'Wood Chuckers', '2021 MVP, 2021 Rookie of the Year, and founding champion.')">
+        <td>9</td>
+        <td>OF</td>
+        <td><strong>Tyler Bortone</strong></td>
+        <td>Wood Chuckers</td>
+        <td>2021 MVP, 2021 Rookie of the Year, and founding champion.</td>
+      </tr>
+      <tr onclick="openPlayerCard('JJ Oliver', 'SS', 'PNW Allstars', 'Former batting champion and proven TWBC performer.')">
+        <td>10</td>
+        <td>SS</td>
+        <td><strong>JJ Oliver</strong></td>
+        <td>PNW Allstars</td>
+        <td>Former batting champion and proven TWBC performer.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="table-card archive-panel" id="rankings-2024">
+    <h2>2024 Final TWBC Player Rankings</h2>
+    <table>
+      <tr><th>Rank</th><th>Pos</th><th>Player</th><th>Team</th><th>Notes</th></tr>
+      
+      <tr onclick="openPlayerCard('Jack Trenerry', 'RHP', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>1</td>
+        <td>RHP</td>
+        <td><strong>Jack Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Paddy Keefer', 'RHP', 'PNW Allstars', 'Final ranking archive entry.')">
+        <td>2</td>
+        <td>RHP</td>
+        <td><strong>Paddy Keefer</strong></td>
+        <td>PNW Allstars</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Kaden Rose', 'OF', 'Wahoos Scout Team', 'Final ranking archive entry.')">
+        <td>3</td>
+        <td>OF</td>
+        <td><strong>Kaden Rose</strong></td>
+        <td>Wahoos Scout Team</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('JJ Oliver', 'SS', 'PNW Allstars', 'Final ranking archive entry.')">
+        <td>4</td>
+        <td>SS</td>
+        <td><strong>JJ Oliver</strong></td>
+        <td>PNW Allstars</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Trey DeBroka', 'TWP', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>5</td>
+        <td>TWP</td>
+        <td><strong>Trey DeBroka</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Joe Trenerry', 'SS', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>6</td>
+        <td>SS</td>
+        <td><strong>Joe Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Will Hartzke', 'SS', 'Wahoos Scout Team', 'Final ranking archive entry.')">
+        <td>7</td>
+        <td>SS</td>
+        <td><strong>Will Hartzke</strong></td>
+        <td>Wahoos Scout Team</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Carter Gallo', 'SS', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>8</td>
+        <td>SS</td>
+        <td><strong>Carter Gallo</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Jake Mullvehill', 'TWP', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>9</td>
+        <td>TWP</td>
+        <td><strong>Jake Mullvehill</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Cooper Pritchett', 'RHP', 'Wahoos Scout Team', 'Final ranking archive entry.')">
+        <td>10</td>
+        <td>RHP</td>
+        <td><strong>Cooper Pritchett</strong></td>
+        <td>Wahoos Scout Team</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="table-card archive-panel" id="rankings-2023">
+    <h2>2023 Final TWBC Player Rankings</h2>
+    <table>
+      <tr><th>Rank</th><th>Pos</th><th>Player</th><th>Team</th><th>Notes</th></tr>
+      
+      <tr onclick="openPlayerCard('Jack Trenerry', 'RHP', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>1</td>
+        <td>RHP</td>
+        <td><strong>Jack Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Carter Gallo', 'SS', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>2</td>
+        <td>SS</td>
+        <td><strong>Carter Gallo</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Matt Pelletier', 'SS', 'Wahoos Scout Team', 'Final ranking archive entry.')">
+        <td>3</td>
+        <td>SS</td>
+        <td><strong>Matt Pelletier</strong></td>
+        <td>Wahoos Scout Team</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('JJ Oliver', 'SS', 'PNW Allstars', 'Final ranking archive entry.')">
+        <td>4</td>
+        <td>SS</td>
+        <td><strong>JJ Oliver</strong></td>
+        <td>PNW Allstars</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Paddy Keefer', 'RHP', 'PNW Allstars', 'Final ranking archive entry.')">
+        <td>5</td>
+        <td>RHP</td>
+        <td><strong>Paddy Keefer</strong></td>
+        <td>PNW Allstars</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Joe Trenerry', 'SS', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>6</td>
+        <td>SS</td>
+        <td><strong>Joe Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Tyler Bortone', 'OF', 'Wood Chuckers', 'Final ranking archive entry.')">
+        <td>7</td>
+        <td>OF</td>
+        <td><strong>Tyler Bortone</strong></td>
+        <td>Wood Chuckers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Jake Mullvehill', 'TWP', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>8</td>
+        <td>TWP</td>
+        <td><strong>Jake Mullvehill</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Max Horner', 'OF', 'Wood Chuckers', 'Final ranking archive entry.')">
+        <td>9</td>
+        <td>OF</td>
+        <td><strong>Max Horner</strong></td>
+        <td>Wood Chuckers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Brandon Lynch', 'RHP', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>10</td>
+        <td>RHP</td>
+        <td><strong>Brandon Lynch</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="table-card archive-panel" id="rankings-2022">
+    <h2>2022 Final TWBC Player Rankings</h2>
+    <table>
+      <tr><th>Rank</th><th>Pos</th><th>Player</th><th>Team</th><th>Notes</th></tr>
+      
+      <tr onclick="openPlayerCard('Joe Trenerry', 'SS', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>1</td>
+        <td>SS</td>
+        <td><strong>Joe Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Jackson Griffith', 'OF', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>2</td>
+        <td>OF</td>
+        <td><strong>Jackson Griffith</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Davis Enfield', 'RHP', 'Puck Fenn', 'Final ranking archive entry.')">
+        <td>3</td>
+        <td>RHP</td>
+        <td><strong>Davis Enfield</strong></td>
+        <td>Puck Fenn</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Carter Gallo', 'SS', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>4</td>
+        <td>SS</td>
+        <td><strong>Carter Gallo</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Brandon Lynch', 'RHP', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>5</td>
+        <td>RHP</td>
+        <td><strong>Brandon Lynch</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Jack Trenerry', 'RHP', 'Wife Beaters National', 'Final ranking archive entry.')">
+        <td>6</td>
+        <td>RHP</td>
+        <td><strong>Jack Trenerry</strong></td>
+        <td>Wife Beaters National</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Nolan Urbanski', 'OF', 'Puck Fenn', 'Final ranking archive entry.')">
+        <td>7</td>
+        <td>OF</td>
+        <td><strong>Nolan Urbanski</strong></td>
+        <td>Puck Fenn</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Jack Urbanski', 'SS', 'Wood Chuckers', 'Final ranking archive entry.')">
+        <td>8</td>
+        <td>SS</td>
+        <td><strong>Jack Urbanski</strong></td>
+        <td>Wood Chuckers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Max Horner', 'OF', 'Wood Chuckers', 'Final ranking archive entry.')">
+        <td>9</td>
+        <td>OF</td>
+        <td><strong>Max Horner</strong></td>
+        <td>Wood Chuckers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+      <tr onclick="openPlayerCard('Brady Gallo', 'OF', 'Bush Campers', 'Final ranking archive entry.')">
+        <td>10</td>
+        <td>OF</td>
+        <td><strong>Brady Gallo</strong></td>
+        <td>Bush Campers</td>
+        <td>Final ranking archive entry.</td>
+      </tr>
+    </table>
+  </section>
+
+  <section class="table-card">
+    <h2>Archive Entry Template</h2>
+    <p class="muted">Use this format when sending older ranking lists.</p>
+    <pre class="code-block">1. POS Player Name — Team — Notes
+2. POS Player Name — Team — Notes
+3. POS Player Name — Team — Notes</pre>
+  </section>
+
+  <section class="rankings-hero">
+    <div>
+      <p class="eyebrow">Rankings Records</p>
+      <h2>Historical leaders from the rankings archive.</h2>
+      <p>Tracking #1 overall finishes, Top 10 appearances, franchise ranking totals, and yearly rankings history.</p>
+    </div>
+    <div class="ranking-number">
+      <span>4</span>
+      <p>Archived Seasons</p>
+    </div>
+  </section>
+
+  <section class="grid-2">
+    <div class="table-card">
+      <h2>#1 Overall Rankings</h2>
+      <table>
+        <tr><th>Year</th><th>#1 Player</th></tr>
+        <tr><td>2022</td><td>Joe Trenerry</td></tr>
+        <tr><td>2023</td><td>Jack Trenerry</td></tr>
+        <tr><td>2024</td><td>Jack Trenerry</td></tr>
+        <tr><td>2025</td><td>Joe Trenerry</td></tr>
+      </table>
+    </div>
+
+    <div class="table-card">
+      <h2>Most #1 Finishes</h2>
+      <table>
+        <tr><th>Player</th><th>Total</th><th>Years</th></tr>
+        <tr><td>Joe Trenerry</td><td>2</td><td>2022, 2025</td></tr>
+        <tr><td>Jack Trenerry</td><td>2</td><td>2023, 2024</td></tr>
+      </table>
+    </div>
+
+    <div class="table-card">
+      <h2>Most Top 10 Appearances</h2>
+      <table>
+        <tr><th>Player</th><th>Appearances</th></tr>
+        <tr><td>Joe Trenerry</td><td>4</td></tr>
+        <tr><td>Jack Trenerry</td><td>4</td></tr>
+        <tr><td>Carter Gallo</td><td>3</td></tr>
+        <tr><td>JJ Oliver</td><td>3</td></tr>
+        <tr><td>Brandon Lynch</td><td>2</td></tr>
+        <tr><td>Max Horner</td><td>2</td></tr>
+        <tr><td>Paddy Keefer</td><td>2</td></tr>
+        <tr><td>Tyler Bortone</td><td>2</td></tr>
+        <tr><td>Jake Mullvehill</td><td>2</td></tr>
+      </table>
+    </div>
+
+    <div class="table-card">
+      <h2>Ranked Players by Franchise</h2>
+      <table>
+        <tr><th>Team</th><th>Top 10 Selections</th></tr>
+        <tr><td>Wife Beaters National</td><td>10</td></tr>
+        <tr><td>Bush Campers</td><td>8</td></tr>
+        <tr><td>PNW Allstars</td><td>4</td></tr>
+        <tr><td>Wood Chuckers</td><td>4</td></tr>
+        <tr><td>Wahoos Scout Team</td><td>4</td></tr>
+        <tr><td>Puck Fenn</td><td>2</td></tr>
+        <tr><td>Pistol Shrimp</td><td>1</td></tr>
+        <tr><td>Lil Nuggets</td><td>1</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="table-card">
+    <h2>Rankings Timeline</h2>
+    <table>
+      <tr><th>Season</th><th>#1 Player</th><th>Final Top 3</th></tr>
+      <tr><td>2022</td><td>Joe Trenerry</td><td>Joe Trenerry, Jackson Griffith, Davis Enfield</td></tr>
+      <tr><td>2023</td><td>Jack Trenerry</td><td>Jack Trenerry, Carter Gallo, Matt Pelletier</td></tr>
+      <tr><td>2024</td><td>Jack Trenerry</td><td>Jack Trenerry, Paddy Keefer, Kaden Rose</td></tr>
+      <tr><td>2025</td><td>Joe Trenerry</td><td>Joe Trenerry, Jack Trenerry, Phillip Northern</td></tr>
+    </table>
+  </section>
+
+</main>
+
+<div class="modal" id="playerModal">
+  <div class="modal-card">
+    <button class="modal-close" onclick="closePlayerCard()">×</button>
+    <p class="eyebrow">Player Card</p>
+    <h2 id="modalName"></h2>
+    <p id="modalInfo"></p>
+    <p id="modalNote"></p>
+  </div>
+</div>
+
+<footer>© 2026 Trenerry Wiffleball Classic</footer>
+<script src="script.js"></script>
+</body>
+</html>
